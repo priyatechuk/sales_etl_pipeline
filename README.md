@@ -12,6 +12,6 @@ TASk :-
 5. Identify and remove duplicate transactions – De-duplicate repeated transaction records.
 6. Handle missing values and invalid records – Separate valid rows from missing/invalid/incomplete rows.
 7. Store rejected records separately – Save invalid/incomplete rows (with reason/run info) to a separate CSV.
-8. Integrate customer, product and transaction datasets – Merge transactions with customer and product datasets.
+8. Integrate customer, product and transaction datasets – Merge transactions with customer and product datasets..
 9. Calculate revenue, discounts, VAT and final sales amounts – Compute per-transaction revenue, discounts, VAT, and final sales total.
 10. Generate store-wise, category-wise and daily sales reports – Produce the three summary reports, then **close the run log** (end time, counts, `SUCCESS`/`FAILED`) and **update the incremental state**.
